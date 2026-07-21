@@ -36,7 +36,7 @@ Welcome to Nike Ecommerce, a Flutter application for buying Nike shoes online.
 
 ## Installation
 
-1. Clone the repository: `git clone https://github.com/seyed-ali-hosseini-nasab/nike_ecommerce.git`
+1. Clone the repository: `git clone https://github.com/seyed-ali-hosseini-nasab2/nike_ecommerce.git`
 2. Change to the project directory: `cd nike_ecommerce`
 3. Install dependencies: `flutter pub get`
 4. Run the app: `flutter run`
@@ -60,4 +60,4 @@ Saeed shahini
 
 email: hoseininasabian110@gmail.com
 
-github: https://github.com/seyed-ali-hosseini-nasab
+github: https://github.com/seyed-ali-hosseini-nasab2
